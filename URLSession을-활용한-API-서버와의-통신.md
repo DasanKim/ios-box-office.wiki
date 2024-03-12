@@ -12,7 +12,7 @@
 
 <br>
 
-## 준비 1 - URLSession의 DataTask 살펴보기
+## [준비 1] URLSession의 DataTask 살펴보기
 실제 네트워크를 호출하지 않고 테스트하기 위해서는 네트워크를 호출하는 것처럼 가장할 수 있는 **가짜**가 필요하다. 가짜를 만들기 위해서 진짜 메서드—URLSession의 dataTask 메서드—를 살펴볼 필요가 있다.
 
 `URLSession의 dataTask(with:completionHandler:)`의 completionHandler는 서버와 통신하여 얻은 결과를 **세가지의 값**으로 전달해준다.
@@ -33,7 +33,7 @@ func dataTask(
 
 <br>
 
-## 준비 2 - 네트워킹을 위한 프로토콜 정의
+## [준비 2] 네트워킹을 위한 프로토콜 정의
 1. **Requestable 프로토콜**
     - URLSession의 `dataTask(with:completionHandler:)`와 동일한 메서드 선언
     ```swift
@@ -62,7 +62,7 @@ func dataTask(
 
 <br>
 
-## 테스트 1 - 다양한 네트워크 상황 재연
+## [테스트 1] 다양한 네트워크 상황 재연
 Requestable를 사용하여 아래와 같이 상황별 네트워크 케이스를 만들 수 있다.
 
 - **SuccessRequester**: 서버로부터 성공적인 응답을 받아 data와 200 응답 코드를 받음
@@ -162,7 +162,7 @@ private func failureCase(description: String, requester: Requestable, path: Stri
 
 <br>
 
-## 테스트 2 - 실제 네트워크 상태와 상관없는 테스트
+## [테스트 2] 실제 네트워크 상태와 상관없는 테스트
 
 NetworkManageable를 채택한 `MockSuccessNetworkManager`과 `MockFailureNetworkManager` 클래스를 통해 실제 네트워크 상태와 관계 네트워킹을 하는 메서드들(ex. ImageManager의 fetchImage등)을 테스트할 수 있다.
 
