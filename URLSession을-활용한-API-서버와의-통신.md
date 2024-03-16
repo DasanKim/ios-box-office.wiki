@@ -15,7 +15,7 @@
 ## [준비 1] URLSession의 DataTask 살펴보기
 실제 네트워크를 호출하지 않고 테스트하기 위해서는 네트워크를 호출하는 것처럼 가장할 수 있는 **가짜**가 필요하다. 가짜를 만들기 위해서 진짜 메서드—URLSession의 dataTask 메서드—를 살펴볼 필요가 있다.
 
-`URLSession의 dataTask(with:completionHandler:)`의 completionHandler는 서버와 통신하여 얻은 결과를 **세가지의 값**으로 전달해준다.
+`URLSession의 dataTask(with:completionHandler:)`의 completionHandler는 서버와 통신하여 얻은 결과를 **세 가지의 값**으로 전달해준다.
     
 ```swift
 func dataTask(
