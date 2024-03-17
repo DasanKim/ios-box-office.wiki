@@ -29,7 +29,7 @@ func dataTask(
 3. **error**: 요청 성공시 nil 반환, 실패시 error 객체 반환
 
 위 세 가지 값을 **우리가 원하는 값으로 설정**하고, 이 결과값을 전달해주는 가짜를 만드는 것이 관건이다.
-이를 위하여 [1Consumption님의 코드](https://github.com/1Consumption/PhotoApp)를 참고하여 두 가지 프로토콜을 정의하는 방식을 채택하였다.
+이를 위하여 [1Consumption님의 코드]()를 참고하여 두 가지 프로토콜을 정의하는 방식을 채택하였다.
 
 <br>
 
